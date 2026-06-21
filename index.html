@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>어린이집 보육 일지 작성 도우미</title>
+  <meta name="description" content="어린이집 보육 교사를 위한 AI 기반 보육 일지 자동 작성 도우미 서비스입니다.">
+
+  <!-- Google Fonts: 고운돋움, 나눔고딕 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Nanum+Gothic:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- React & React DOM UMD -->
+  <script src="https://unpkg.com/react@18.2.0/umd/react.production.min.js"></script>
+  <script src="https://unpkg.com/react-dom@18.2.0/umd/react-dom.production.min.js"></script>
+</head>
+<body>
+  <div id="root"></div>
+
+  <!-- React 글로벌 숏컷 선언 -->
+  <script>
+    window.h = React.createElement;
+    window.Fragment = React.Fragment;
+  </script>
+
+  <!-- JS Scripts: 로직 및 데이터베이스 -->
+  <script src="src/db/db.js"></script>
+  <script src="src/services/ai.js"></script>
+
+  <!-- JS Scripts: React 컴포넌트 -->
+  <script src="src/components/Layout.js"></script>
+  <script src="src/components/Children.js"></script>
+  <script src="src/components/Dashboard.js"></script>
+  <script src="src/components/History.js"></script>
+  <script src="src/components/Settings.js"></script>
+
+  <!-- Main App 실행 -->
+  <script src="app.js"></script>
+</body>
+</html>
